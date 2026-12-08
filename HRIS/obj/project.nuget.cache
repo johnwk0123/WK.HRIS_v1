@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "PDN27z2wT2Y=",
+  "success": true,
+  "projectFilePath": "D:\\Local Projects\\WK.HRIS_v1\\WK.HRIS_v1\\HRIS\\HRIS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\John Kenneth\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\John Kenneth\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
